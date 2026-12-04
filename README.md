@@ -6,7 +6,7 @@ See https://bugzilla.mozilla.org/show_bug.cgi?id=1577227#c10.
 ## Crawl data
 
 `queries/01-mozgetall-bodies.sql`: HTTP Archive 2026-10-01 crawl, desktop client, root and secondary
-pages, script and HTML responses whose body contains `mozGetAll` (78.7 TB processed). Output in
+pages, script and HTML responses whose body contains `mozGetAll` (71.6 TiB processed). Output in
 `queries/01-mozgetall-bodies.csv`: 957 responses, 110 distinct bodies, 948 pages (861 root pages).
 
 `scripts/pages.py` classifies each page by its matches (`data/pages.jsonl`):
